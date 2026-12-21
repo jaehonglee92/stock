@@ -15,9 +15,10 @@ body {
 }
 header {
   display: flex; justify-content: space-between; align-items: baseline;
-  padding: 14px 16px 6px; max-width: 760px; margin: 0 auto;
+  padding: 14px 16px 6px; max-width: 760px; margin: 0 auto; gap: 10px;
 }
-.brand { font-weight: 800; font-size: 18px; color: var(--text); text-decoration: none; }
+#basedate { font-size: 12px; text-align: right; }
+.brand { white-space: nowrap; font-weight: 800; font-size: 18px; color: var(--text); text-decoration: none; }
 .muted { color: var(--muted); }
 .small { font-size: 12.5px; }
 main, footer { max-width: 760px; margin: 0 auto; padding: 0 16px; }
