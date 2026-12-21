@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111827">
+<title>쌍바닥 타점 분석기</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <a href="#" class="brand">쌍바닥 타점 분석기</a>
+  <div id="basedate" class="muted"></div>
+</header>
+
+<div class="searchbar">
+  <input id="q" type="search" placeholder="종목명 또는 종목코드 (예: 삼성전자, 005930)" autocomplete="off" enterkeyhint="search">
+  <ul id="suggest" hidden></ul>
+</div>
+
+<main>
+  <section id="home">
+    <nav id="tabs"></nav>
+    <ul id="list" class="list"></ul>
+    <p class="muted small">매일 장 마감 뒤(평일 저녁) 전 종목을 다시 분석합니다. 장중 움직임은 반영되지 않습니다.</p>
+  </section>
+
+  <section id="detail" hidden></section>
+</main>
+
+<footer class="muted small">
+  이 페이지는 유튜브 영상 속 매매 기법(쌍바닥 + 거래량 + 지지·저항)을 규칙으로 옮긴 학습용 도구입니다.
+  투자 권유가 아니며, 모든 판단과 책임은 본인에게 있습니다.
+</footer>
+</body>
+</html>
